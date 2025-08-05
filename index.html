@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Binary Converter & Calculator</title>
+  <link rel="stylesheet" href="App.css">
+</head>
+<body>
+  <main>
+    <section class="DecimalandBinaryConverter">
+      <h2>Decimal and  Binary Converter</h2>
+      <input type="text" id="numberInput" placeholder="Enter number...">
+      <select id="conversionType">
+        <option value="toBinary">Decimal to Binary</option>
+        <option value="toDecimal">Binary to Decimal</option>
+      </select>
+      <button onclick="convert()">Convert</button>
+      <p id="conversionResult"></p>
+    </section>
+
+    <section>
+      <h2>Binary Arithmetic</h2>
+      <input type="text" id="bin1" placeholder="Binary 1">
+      <select id="operator">
+        <option value="+">+</option>
+        <option value="-">−</option>
+        <option value="*">×</option>
+         <option value="*">/</option>
+      </select>
+      <input type="text" id="bin2" placeholder="Binary 2">
+      <button onclick="calculate()">Calculate</button>
+      <p id="calcResult"></p>
+    </section>
+
+    <section>
+      <h2>BODMAS Expression</h2>
+      <input type="text" id="bodmasInput" placeholder="e.g. (1010 + 0101) * 10">
+      <button onclick="evaluateExpression()">Evaluate</button>
+      <p id="bodmasResult"></p>
+    </section>
+
+    <section>
+      <h2>ASCII Table</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Symbol</th>
+            <th>Binary</th>
+            <th>HTML Code</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody id="asciiTableBody"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="App.js"></script>
+</body>
+</html>
